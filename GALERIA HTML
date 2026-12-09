@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Tueste Lento</title>
+        <link rel="stylesheet" href="styles.css">
+             
+        <body>
+            
+
+            <menu>
+                <nav class="menu">
+                    <div class="nav_container">
+                        <a href="#" class="nav_logo">
+                            <h2>TUESTE LENTO</h2>
+                        </a>
+                    </div>
+                </nav>
+<nav>
+  <ul>
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Cursos</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+</nav>
+
+  </ul>
+</nav>
+        </button>
+            </tr>
+                        </div>
+                      </nav>
+                    </div>
+                  </nav>
+                  
+                  <!---====================GALERIA==========================-->
+                   <div class="galeria img">
+
+                  <galeria class="galeria">
+                   
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxIhRusmew7otb7mavRcSns2TSRuVy6przWK8HGV7cA&s=200"                
+                   </galeria class="galeria"> 
+                   
+                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4hBKwv1ShhaXLP17HajiOV4KBM3CgLUr3kvXoXEyfNQ&s=200"
+                   <galeria class="galeria">
+
+                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzaYEzVDGdc7Zk5APy-hS3nZp2Wa_a5zwDd__E9xmuA&s=200"
+                   <galeria class="galeria">
+
+                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXZVNAmVymvGLCR_HeE6oo3N0OcWtK-v4v4eHx8W289w&s200"
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi galería</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      padding: 16px;
+    }
+
+    h1 { text-align: center; margin-bottom: 20px; }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .foto {
+      position: relative;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .foto img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;    /* todas del mismo tamaño */
+      object-fit: cover;      /* recorta sin deformar */
+      transition: transform 0.3s;
+    }
+
+    .foto:hover img { transform: scale(1.08); }
+
+    .foto figcaption {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 10px;
+      color: white;
+      text-align: center;
+      background: rgba(0,0,0,0.55);
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="galeria">
+    <figure class="foto">
+      <img src="https://picsum.photos/id/10/600/450" alt="Paisaje 1">
+      <figcaption>Foto 1</figcaption>
+    </figure>
+    <figure class="foto">
+      <img src="https://picsum.photos/id/15/600/450" alt="Paisaje 2">
+      <figcaption>Foto 2</figcaption>
+    </figure>
+    <figure class="foto">
+      <img src="https://picsum.photos/id/29/600/450" alt="Paisaje 3">
+      <figcaption>Foto 3</figcaption>
+    </figure>
+    <figure class="foto">
+      <img src="https://picsum.photos/id/37/600/450" alt="Foto de ejemplo 4">
+      <figcaption>Foto 4</figcaption>
+    </figure>
+  </div>
+</body>
+</html>  
+             
+
+
+
+
+
+
+
+
+                 </body>
